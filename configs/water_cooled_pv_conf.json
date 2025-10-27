@@ -1,0 +1,31 @@
+{
+  "mqtt": {
+    "host": "192.168.1.14",
+    "port": 1883,
+    "topics": ["sensors/#"],
+    "client_id": "esp32_logger",
+    "device_name": "water_cooled_pv"
+  },
+  "logging": {
+    "base_folder": "/mnt/data_storage/Mqtt_loggers/data_storage/water_cooled_pv",
+    "log_retention_days": 7,
+    "file_suffix": "water_cooled_pv",
+    "time_step": 3,
+    "header": [
+      "timestamp",
+      "temp_1",
+      "temp_2",
+      "temp_3",
+      "temp_4",
+      "temp_5",
+      "temp_6",
+      "temp_7",
+      "temp_8",
+      "temp_9",
+      "temp_10",
+      "water_level",
+      "irradiance",
+      "ssr_status"
+    ]
+  }
+}
